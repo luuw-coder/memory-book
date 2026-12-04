@@ -25,3 +25,11 @@ Khuyến nghị chạy qua GitHub Pages hoặc máy chủ tĩnh để có môi t
 
 ## Ghi chú
 Bản hiện tại hỗ trợ tạo/sửa/tự lưu, danh mục, Tags, ghim, yêu thích, tìm kiếm, lọc, thùng rác/khôi phục, giao diện sáng/tối và sao lưu JSON.
+
+## Tối ưu bộ nhớ (bản cập nhật)
+- Nội dung đầy đủ của mỗi văn bản được lưu riêng trong IndexedDB theo khóa `body:<id>`.
+- Khi khởi động, ứng dụng chỉ nạp thông tin danh sách và đoạn xem trước; nội dung đầy đủ chỉ được đọc khi mở văn bản.
+- Danh sách hiển thị theo từng đợt 40 văn bản bằng nút **Tải thêm 40 văn bản**.
+- Dữ liệu từ phiên bản cũ được chuyển tự động sang cấu trúc mới khi mở ứng dụng lần đầu. Không cần xóa dữ liệu trình duyệt.
+- Tìm kiếm nhanh hiện quét tiêu đề, đoạn xem trước, thẻ và danh mục; không quét toàn bộ phần thân văn bản.
+- Bản sao lưu JSON vẫn bao gồm đầy đủ nội dung của tất cả văn bản.
